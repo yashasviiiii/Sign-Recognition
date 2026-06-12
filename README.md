@@ -190,7 +190,6 @@ See `sign_language_pytorch.ipynb` for a PyTorch-based implementation.
 
 ## Results
 
-![Demo Screenshot](https://user-images.githubusercontent.com/29236532/55287090-3f2a2c00-53c2-11e9-92ac-2b04f391b06d.png)
 
 - **Test Accuracy**: ~94%
 - **Inference**: Real-time via webcam
